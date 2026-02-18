@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sigilos</title>
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nosifer&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="blood-layer" id="bloodLayer"></div>
+    <div class="grain"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <div class="overlay" id="startOverlay">
+    <div class="overlay__card">
+      <div class="overlay__mark" aria-hidden="true"></div>
+      <h1 class="title">ENTRAR</h1>
+      <p class="subtitle">Toque/click para iniciar o som e revelar os símbolos.</p>
+      <div class="overlay__actions">
+        <button class="btn" id="startBtn">INICIAR</button>
+        <button class="btn btn--ghost" id="muteBtn" aria-pressed="false">SOM: OFF</button>
+      </div>
+      <p class="hint">Dica: passe o mouse por cima — o brilho fica.</p>
+    </div>
+  </div>
+
+  <main class="stage" aria-label="Símbolos">
+    <section class="sigils sigils--left">
+      <button class="sigil" data-color="#7CFF6B" aria-label="Milo">
+        <img src="assets/sigil-gamepad.png" alt="" draggable="false" />
+        <span class="name">Milo</span>
+      </button>
+
+      <button class="sigil" data-color="#8A6BFF" aria-label="Val">
+        <img src="assets/sigil-card.png" alt="" draggable="false" />
+        <span class="name">Val</span>
+      </button>
+
+      <button class="sigil" data-color="#5BE7FF" aria-label="Luna">
+        <img src="assets/sigil-dice.png" alt="" draggable="false" />
+        <span class="name">Luna</span>
+      </button>
+    </section>
+
+    <section class="core" aria-label="Símbolo central">
+      <div class="core__halo" aria-hidden="true"></div>
+      <div class="core__frame">
+        <img class="core__symbol" src="assets/core-eye.png" alt="Símbolo central" draggable="false" />
+      </div>
+      <div class="core__pulse" aria-hidden="true"></div>
+    </section>
+
+    <section class="sigils sigils--right">
+      <button class="sigil" data-color="#FF6BD6" aria-label="Neil">
+        <img src="assets/sigil-skate.png" alt="" draggable="false" />
+        <span class="name">Neil</span>
+      </button>
+
+      <button class="sigil" data-color="#FFB86B" aria-label="Lucas">
+        <img src="assets/sigil-baseball.png" alt="" draggable="false" />
+        <span class="name">Lucas</span>
+      </button>
+
+      <button class="sigil" data-color="#6B7CFF" aria-label="Jhonny">
+        <img src="assets/sigil-guitar.png" alt="" draggable="false" />
+        <span class="name">Jhonny</span>
+      </button>
+    </section>
+  </main>
+
+  <footer class="footer" aria-hidden="true">
+    <span>—</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
